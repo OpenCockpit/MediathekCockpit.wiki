@@ -15,7 +15,6 @@
 | `enigma2-plugin-systemplugins-cachecockpit` | Adds downloaded files to MovieCockpit's cache |
 | `enigma2-plugin-systemplugins-jobcockpit` | Job manager for downloads and the download list |
 | `enigma2-plugin-skincomponents-componentscockpit` | Skin components |
-| `enigma2-plugin-systemskins-fontcockpit` | Fonts |
 
 Install the package, then **restart Enigma2**.
 
