@@ -47,7 +47,7 @@ listings of the Mediatheken. MediathekCockpit has no catalogue of its own. The b
 | JobCockpit (JOC) | Runs and shows the downloads (job manager id `MTC`) and the temporary playback download (`TMP`) |
 | CacheCockpit (CAC) | Newly downloaded files are added to MovieCockpit's cache |
 | MovieCockpit (MVC) | Shows the downloaded files; offers a "Mediathek Download" button |
-| ComponentsCockpit, FontCockpit | Skin components and fonts |
+| ComponentsCockpit | Skin components |
 
 ## Licence
 
