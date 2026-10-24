@@ -38,7 +38,6 @@ listings of the Mediatheken. MediathekCockpit has no catalogue of its own. The b
 | [Channels and Logos](Channels-and-Logos) | everyone | Channel logos, channel mapping for MovieCockpit |
 | [Integration](Integration) | everyone | How MovieCockpit and the EPG open it |
 | [Troubleshooting](Troubleshooting) | everyone | Problems, logging, limitations |
-| [Architecture](Architecture) | developers | Files, data flow, row layout, skin |
 
 ## Related plugins
 
