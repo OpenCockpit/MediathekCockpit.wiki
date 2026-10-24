@@ -38,7 +38,6 @@ listings of the Mediatheken. MediathekCockpit has no catalogue of its own. The b
 | [Channels and Logos](Channels-and-Logos) | everyone | Channel logos, channel mapping for MovieCockpit |
 | [Integration](Integration) | everyone | How MovieCockpit and the EPG open it |
 | [Troubleshooting](Troubleshooting) | everyone | Problems, logging, limitations |
-| [Architecture](Architecture) | developers | Files, data flow, row layout, skin |
 
 ## Related plugins
 
@@ -47,7 +46,7 @@ listings of the Mediatheken. MediathekCockpit has no catalogue of its own. The b
 | JobCockpit (JOC) | Runs and shows the downloads (job manager id `MTC`) and the temporary playback download (`TMP`) |
 | CacheCockpit (CAC) | Newly downloaded files are added to MovieCockpit's cache |
 | MovieCockpit (MVC) | Shows the downloaded files; offers a "Mediathek Download" button |
-| ComponentsCockpit, FontCockpit | Skin components and fonts |
+| ComponentsCockpit | Skin components |
 
 ## Licence
 
