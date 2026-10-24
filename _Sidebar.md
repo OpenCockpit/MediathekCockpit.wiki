@@ -14,7 +14,3 @@
 - [Channels and Logos](Channels-and-Logos)
 - [Integration](Integration)
 - [Troubleshooting](Troubleshooting)
-
-**Under the hood**
-
-- [Architecture](Architecture)
