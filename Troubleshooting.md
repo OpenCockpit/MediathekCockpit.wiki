@@ -27,6 +27,19 @@ steps. Set it back to `INFO` afterwards; `DEBUG` is verbose. JobCockpit lines st
 The download directory in the settings does not exist or is not mounted (a NAS that is switched off, for example). Mount it,
 or choose another directory.
 
+## Programmes of ORF (and some others) cannot be downloaded or played
+
+Some broadcasters, ORF above all, allow a programme only in their own country. A box elsewhere is sent a playlist with no video in it; the debug log
+then has `No segments found in playlist` and the plugin reports *No valid stream detected* (in the web interface with the hint that it may not
+be available in your country). Programmes of ARD, ZDF and most others are not affected. Nothing in the plugin can change this.
+
+## The page is missing in OpenWebif
+
+- Restart Enigma2 once after installing or updating the plugin; OpenWebif reads the pages of plugins when it starts.
+- The debug log has the line `MTC: INFO: WebInterface.py: register: web interface added to OpenWebif: /mediathek` at the start. If it says
+  *OpenWebif is not there*, OpenWebif has not run on the box yet. Open its page once, restart Enigma2 and look again.
+- See [Web Interface](Web-Interface).
+
 ## A download stays at 0 %
 
 - The server may be slow to answer. Wait a minute.

@@ -17,6 +17,7 @@ This wiki describes version **0.15.1**.
   programme is a stream. See [Playback](Playback).
 - **Download** programmes, several at a time, with cover, description and channel, so they appear in MovieCockpit
   with a cover and a channel logo. See [Downloads](Downloads).
+- **Use it from a browser.** A page in OpenWebif lets you search and queue downloads from your PC or phone. See [Web Interface](Web-Interface).
 - **Filter the noise.** Hide audio-described versions, trailers, sign-language versions and very short clips.
 - **Hook into other plugins.** MovieCockpit's info screen and the EPG info of Enigma2 can open MediathekCockpit with
   the programme's title already searched. See [Integration](Integration).
@@ -34,6 +35,7 @@ listings of the Mediatheken. MediathekCockpit has no catalogue of its own. The b
 | [Searching](Searching) | everyone | Text search, channels, filters, what the entries show |
 | [Playback](Playback) | everyone | How watching works and what happens to the temporary file |
 | [Downloads](Downloads) | everyone | Quality, file names, what is saved, the download manager |
+| [Web Interface](Web-Interface) | everyone | Search and download from OpenWebif in a browser |
 | [Settings](Settings) | everyone | Every setting |
 | [Channels and Logos](Channels-and-Logos) | everyone | Channel logos, channel mapping for MovieCockpit |
 | [Integration](Integration) | everyone | How MovieCockpit and the EPG open it |

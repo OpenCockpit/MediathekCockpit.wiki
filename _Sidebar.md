@@ -10,6 +10,7 @@
 - [Searching](Searching)
 - [Playback](Playback)
 - [Downloads](Downloads)
+- [Web Interface](Web-Interface)
 - [Settings](Settings)
 - [Channels and Logos](Channels-and-Logos)
 - [Integration](Integration)

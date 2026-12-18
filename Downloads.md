@@ -9,6 +9,8 @@ them there. MediathekCockpit supports downloading several files in parallel.
 A message confirms *"Download added"* with the programme's name. If it says *"Download failed: Please check movie
 directory in plugin settings"*, the download directory does not exist (see below).
 
+You can also queue downloads from a browser: see [Web Interface](Web-Interface).
+
 ## Which video is fetched
 
 The service lists up to three addresses for a programme: low, medium and HD. The *Movie resolution* setting says which one you
